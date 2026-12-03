@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 4,
+  "owner": "hana-sato",
+  "spec_ref": "CM-08",
+  "task_id": "report-auditor-0868",
+  "title": "Report Rendering Auditor 0868"
+}

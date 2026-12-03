@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 4,
+  "owner": "hana-sato",
+  "spec_ref": "CM-10",
+  "task_id": "notify-collector-0895",
+  "title": "Notification Dispatch Collector 0895"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 6,
+  "owner": "hana-sato",
+  "spec_ref": "CM-10",
+  "task_id": "notify-checker-0923",
+  "title": "Notification Dispatch Checker 0923"
+}

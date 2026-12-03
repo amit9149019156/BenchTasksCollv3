@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 2,
+  "owner": "hana-sato",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-gateway-0952",
+  "title": "Logging And Telemetry Gateway 0952"
+}

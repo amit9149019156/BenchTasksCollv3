@@ -1,0 +1,8 @@
+{
+  "capability": "Search Index",
+  "complexity": 3,
+  "owner": "hana-sato",
+  "spec_ref": "CM-09",
+  "task_id": "index-runner-0940",
+  "title": "Search Index Runner 0940"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 1,
+  "owner": "hana-sato",
+  "spec_ref": "CM-07",
+  "task_id": "storage-worker-0871",
+  "title": "Storage Sync Worker 0871"
+}

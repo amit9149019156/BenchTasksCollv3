@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 9,
+  "owner": "hana-sato",
+  "spec_ref": "CM-10",
+  "task_id": "notify-gateway-0882",
+  "title": "Notification Dispatch Gateway 0882"
+}

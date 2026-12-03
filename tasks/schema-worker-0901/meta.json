@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 5,
+  "owner": "hana-sato",
+  "spec_ref": "CM-02",
+  "task_id": "schema-worker-0901",
+  "title": "Data Validation Worker 0901"
+}

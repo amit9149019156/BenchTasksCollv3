@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 10,
+  "owner": "hana-sato",
+  "spec_ref": "CM-05",
+  "task_id": "auth-bridge-0947",
+  "title": "Access Control Bridge 0947"
+}

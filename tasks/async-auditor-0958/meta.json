@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 5,
+  "owner": "hana-sato",
+  "spec_ref": "CM-07",
+  "task_id": "async-auditor-0958",
+  "title": "Async Scheduling Auditor 0958"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Search Index",
+  "complexity": 2,
+  "owner": "hana-sato",
+  "spec_ref": "CM-09",
+  "task_id": "index-rewriter-0879",
+  "title": "Search Index Rewriter 0879"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 4,
+  "owner": "hana-sato",
+  "spec_ref": "CM-01",
+  "task_id": "async-bridge-0917",
+  "title": "Async Scheduling Bridge 0917"
+}

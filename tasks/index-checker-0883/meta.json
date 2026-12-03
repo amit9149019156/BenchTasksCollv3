@@ -1,0 +1,8 @@
+{
+  "capability": "Search Index",
+  "complexity": 7,
+  "owner": "hana-sato",
+  "spec_ref": "CM-09",
+  "task_id": "index-checker-0883",
+  "title": "Search Index Checker 0883"
+}

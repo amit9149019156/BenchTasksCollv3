@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 7,
+  "owner": "hana-sato",
+  "spec_ref": "CM-08",
+  "task_id": "report-collector-0885",
+  "title": "Report Rendering Collector 0885"
+}

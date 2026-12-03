@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 9,
+  "owner": "hana-sato",
+  "spec_ref": "CM-04",
+  "task_id": "telemetry-worker-0881",
+  "title": "Logging And Telemetry Worker 0881"
+}

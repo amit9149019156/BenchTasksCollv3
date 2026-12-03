@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 3,
+  "owner": "hana-sato",
+  "spec_ref": "CM-02",
+  "task_id": "schema-dispatcher-0846",
+  "title": "Data Validation Dispatcher 0846"
+}

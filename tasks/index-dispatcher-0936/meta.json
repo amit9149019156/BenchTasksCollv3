@@ -1,0 +1,8 @@
+{
+  "capability": "Search Index",
+  "complexity": 8,
+  "owner": "hana-sato",
+  "spec_ref": "CM-09",
+  "task_id": "index-dispatcher-0936",
+  "title": "Search Index Dispatcher 0936"
+}

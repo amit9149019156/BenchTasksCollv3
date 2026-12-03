@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 10,
+  "owner": "hana-sato",
+  "spec_ref": "CM-01",
+  "task_id": "async-checker-0913",
+  "title": "Async Scheduling Checker 0913"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 7,
+  "owner": "hana-sato",
+  "spec_ref": "CM-04",
+  "task_id": "parser-dispatcher-0856",
+  "title": "File Parsing Dispatcher 0856"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 3,
+  "owner": "hana-sato",
+  "spec_ref": "CM-07",
+  "task_id": "storage-normalizer-0894",
+  "title": "Storage Sync Normalizer 0894"
+}

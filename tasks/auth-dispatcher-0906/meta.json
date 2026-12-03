@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 9,
+  "owner": "hana-sato",
+  "spec_ref": "CM-05",
+  "task_id": "auth-dispatcher-0906",
+  "title": "Access Control Dispatcher 0906"
+}

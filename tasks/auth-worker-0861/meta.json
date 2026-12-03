@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 3,
+  "owner": "hana-sato",
+  "spec_ref": "CM-05",
+  "task_id": "auth-worker-0861",
+  "title": "Access Control Worker 0861"
+}

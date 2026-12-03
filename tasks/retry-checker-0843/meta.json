@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 5,
+  "owner": "hana-sato",
+  "spec_ref": "CM-06",
+  "task_id": "retry-checker-0843",
+  "title": "Network Retry Checker 0843"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Search Index",
+  "complexity": 7,
+  "owner": "hana-sato",
+  "spec_ref": "CM-11",
+  "task_id": "index-auditor-0938",
+  "title": "Search Index Auditor 0938"
+}

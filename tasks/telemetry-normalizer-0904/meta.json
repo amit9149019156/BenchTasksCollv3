@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 4,
+  "owner": "hana-sato",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-normalizer-0904",
+  "title": "Logging And Telemetry Normalizer 0904"
+}

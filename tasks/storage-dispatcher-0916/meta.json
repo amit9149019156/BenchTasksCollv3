@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 9,
+  "owner": "hana-sato",
+  "spec_ref": "CM-08",
+  "task_id": "storage-dispatcher-0916",
+  "title": "Storage Sync Dispatcher 0916"
+}

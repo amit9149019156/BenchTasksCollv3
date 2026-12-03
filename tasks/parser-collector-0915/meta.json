@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 7,
+  "owner": "hana-sato",
+  "spec_ref": "CM-05",
+  "task_id": "parser-collector-0915",
+  "title": "File Parsing Collector 0915"
+}

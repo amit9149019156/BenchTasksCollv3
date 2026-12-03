@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 8,
+  "owner": "hana-sato",
+  "spec_ref": "CM-10",
+  "task_id": "notify-rewriter-0929",
+  "title": "Notification Dispatch Rewriter 0929"
+}

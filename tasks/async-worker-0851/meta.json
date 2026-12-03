@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 3,
+  "owner": "hana-sato",
+  "spec_ref": "CM-01",
+  "task_id": "async-worker-0851",
+  "title": "Async Scheduling Worker 0851"
+}

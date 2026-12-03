@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 6,
+  "owner": "hana-sato",
+  "spec_ref": "CM-01",
+  "task_id": "async-runner-0890",
+  "title": "Async Scheduling Runner 0890"
+}

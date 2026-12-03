@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 9,
+  "owner": "hana-sato",
+  "spec_ref": "CM-07",
+  "task_id": "storage-checker-0873",
+  "title": "Storage Sync Checker 0873"
+}

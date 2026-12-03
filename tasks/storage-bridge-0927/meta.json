@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 3,
+  "owner": "hana-sato",
+  "spec_ref": "CM-07",
+  "task_id": "storage-bridge-0927",
+  "title": "Storage Sync Bridge 0927"
+}

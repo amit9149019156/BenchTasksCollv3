@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 5,
+  "owner": "hana-sato",
+  "spec_ref": "CM-02",
+  "task_id": "schema-normalizer-0944",
+  "title": "Data Validation Normalizer 0944"
+}

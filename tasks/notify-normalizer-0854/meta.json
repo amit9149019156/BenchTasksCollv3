@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 2,
+  "owner": "hana-sato",
+  "spec_ref": "CM-10",
+  "task_id": "notify-normalizer-0854",
+  "title": "Notification Dispatch Normalizer 0854"
+}

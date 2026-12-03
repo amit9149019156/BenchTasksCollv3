@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 1,
+  "owner": "hana-sato",
+  "spec_ref": "CM-08",
+  "task_id": "report-bridge-0887",
+  "title": "Report Rendering Bridge 0887"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 2,
+  "owner": "hana-sato",
+  "spec_ref": "CM-05",
+  "task_id": "retry-auditor-0918",
+  "title": "Network Retry Auditor 0918"
+}

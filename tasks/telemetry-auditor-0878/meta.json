@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 3,
+  "owner": "hana-sato",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-auditor-0878",
+  "title": "Logging And Telemetry Auditor 0878"
+}

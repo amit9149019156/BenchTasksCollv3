@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 6,
+  "owner": "hana-sato",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-runner-0910",
+  "title": "Logging And Telemetry Runner 0910"
+}

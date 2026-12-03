@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 7,
+  "owner": "hana-sato",
+  "spec_ref": "CM-10",
+  "task_id": "schema-rewriter-0959",
+  "title": "Data Validation Rewriter 0959"
+}

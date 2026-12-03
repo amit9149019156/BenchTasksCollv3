@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 10,
+  "owner": "hana-sato",
+  "spec_ref": "CM-08",
+  "task_id": "report-normalizer-0924",
+  "title": "Report Rendering Normalizer 0924"
+}
