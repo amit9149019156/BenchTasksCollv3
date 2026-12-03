@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 3,
+  "owner": "gideon-park",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-bridge-0837",
+  "title": "Logging And Telemetry Bridge 0837"
+}

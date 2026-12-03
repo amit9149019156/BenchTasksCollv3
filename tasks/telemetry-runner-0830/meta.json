@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 9,
+  "owner": "gideon-park",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-runner-0830",
+  "title": "Logging And Telemetry Runner 0830"
+}

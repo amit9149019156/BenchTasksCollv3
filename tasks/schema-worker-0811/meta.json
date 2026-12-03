@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 9,
+  "owner": "gideon-park",
+  "spec_ref": "CM-06",
+  "task_id": "schema-worker-0811",
+  "title": "Data Validation Worker 0811"
+}

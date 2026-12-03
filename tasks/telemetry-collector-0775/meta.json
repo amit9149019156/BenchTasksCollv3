@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 6,
+  "owner": "gideon-park",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-collector-0775",
+  "title": "Logging And Telemetry Collector 0775"
+}

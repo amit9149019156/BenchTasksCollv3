@@ -1,0 +1,7 @@
+# File Parsing Bridge 0747
+
+Owner: gideon-park
+Capability: File Parsing
+Spec section: CM-04 File Parsing
+
+Build a file parsing component for parser-bridge-0747. The component must be usable as a standalone module and report diagnostics through the shared telemetry shim.

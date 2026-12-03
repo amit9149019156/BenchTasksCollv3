@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 6,
+  "owner": "gideon-park",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-normalizer-0744",
+  "title": "Logging And Telemetry Normalizer 0744"
+}

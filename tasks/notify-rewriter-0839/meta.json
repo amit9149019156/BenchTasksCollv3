@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 6,
+  "owner": "gideon-park",
+  "spec_ref": "CM-10",
+  "task_id": "notify-rewriter-0839",
+  "title": "Notification Dispatch Rewriter 0839"
+}

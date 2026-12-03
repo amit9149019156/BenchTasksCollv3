@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 5,
+  "owner": "gideon-park",
+  "spec_ref": "CM-07",
+  "task_id": "storage-worker-0741",
+  "title": "Storage Sync Worker 0741"
+}

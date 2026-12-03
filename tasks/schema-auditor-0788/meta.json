@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 10,
+  "owner": "gideon-park",
+  "spec_ref": "CM-02",
+  "task_id": "schema-auditor-0788",
+  "title": "Data Validation Auditor 0788"
+}

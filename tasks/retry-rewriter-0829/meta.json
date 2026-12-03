@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 3,
+  "owner": "gideon-park",
+  "spec_ref": "CM-06",
+  "task_id": "retry-rewriter-0829",
+  "title": "Network Retry Rewriter 0829"
+}

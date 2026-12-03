@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 4,
+  "owner": "gideon-park",
+  "spec_ref": "CM-05",
+  "task_id": "auth-rewriter-0799",
+  "title": "Access Control Rewriter 0799"
+}

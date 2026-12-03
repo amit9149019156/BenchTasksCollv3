@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 9,
+  "owner": "gideon-park",
+  "spec_ref": "CM-07",
+  "task_id": "retry-gateway-0772",
+  "title": "Network Retry Gateway 0772"
+}

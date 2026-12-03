@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 6,
+  "owner": "gideon-park",
+  "spec_ref": "CM-01",
+  "task_id": "auth-checker-0763",
+  "title": "Access Control Checker 0763"
+}

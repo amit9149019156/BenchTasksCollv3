@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 5,
+  "owner": "gideon-park",
+  "spec_ref": "CM-04",
+  "task_id": "parser-dispatcher-0776",
+  "title": "File Parsing Dispatcher 0776"
+}

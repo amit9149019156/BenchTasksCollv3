@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 1,
+  "owner": "gideon-park",
+  "spec_ref": "CM-04",
+  "task_id": "parser-checker-0723",
+  "title": "File Parsing Checker 0723"
+}

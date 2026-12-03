@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 4,
+  "owner": "gideon-park",
+  "spec_ref": "CM-10",
+  "task_id": "notify-auditor-0738",
+  "title": "Notification Dispatch Auditor 0738"
+}

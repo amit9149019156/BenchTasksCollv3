@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 1,
+  "owner": "gideon-park",
+  "spec_ref": "CM-05",
+  "task_id": "auth-bridge-0767",
+  "title": "Access Control Bridge 0767"
+}

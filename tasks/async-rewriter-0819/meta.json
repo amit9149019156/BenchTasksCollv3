@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 4,
+  "owner": "gideon-park",
+  "spec_ref": "CM-10",
+  "task_id": "async-rewriter-0819",
+  "title": "Async Scheduling Rewriter 0819"
+}

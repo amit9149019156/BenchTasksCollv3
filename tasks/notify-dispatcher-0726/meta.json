@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 3,
+  "owner": "gideon-park",
+  "spec_ref": "CM-10",
+  "task_id": "notify-dispatcher-0726",
+  "title": "Notification Dispatch Dispatcher 0726"
+}

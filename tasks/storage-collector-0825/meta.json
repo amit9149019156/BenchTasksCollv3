@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 6,
+  "owner": "gideon-park",
+  "spec_ref": "CM-02",
+  "task_id": "storage-collector-0825",
+  "title": "Storage Sync Collector 0825"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 7,
+  "owner": "gideon-park",
+  "spec_ref": "CM-10",
+  "task_id": "async-bridge-0787",
+  "title": "Async Scheduling Bridge 0787"
+}

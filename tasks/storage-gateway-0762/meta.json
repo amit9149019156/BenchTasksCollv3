@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 7,
+  "owner": "gideon-park",
+  "spec_ref": "CM-03",
+  "task_id": "storage-gateway-0762",
+  "title": "Storage Sync Gateway 0762"
+}

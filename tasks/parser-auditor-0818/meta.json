@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 9,
+  "owner": "gideon-park",
+  "spec_ref": "CM-04",
+  "task_id": "parser-auditor-0818",
+  "title": "File Parsing Auditor 0818"
+}

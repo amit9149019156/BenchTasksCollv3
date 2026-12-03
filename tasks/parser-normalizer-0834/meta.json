@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 8,
+  "owner": "gideon-park",
+  "spec_ref": "CM-10",
+  "task_id": "parser-normalizer-0834",
+  "title": "File Parsing Normalizer 0834"
+}

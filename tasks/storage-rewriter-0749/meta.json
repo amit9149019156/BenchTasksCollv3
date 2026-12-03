@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 5,
+  "owner": "gideon-park",
+  "spec_ref": "CM-07",
+  "task_id": "storage-rewriter-0749",
+  "title": "Storage Sync Rewriter 0749"
+}

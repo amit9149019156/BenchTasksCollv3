@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 1,
+  "owner": "gideon-park",
+  "spec_ref": "CM-04",
+  "task_id": "parser-bridge-0727",
+  "title": "File Parsing Bridge 0727"
+}

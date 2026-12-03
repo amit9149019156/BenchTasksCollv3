@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 5,
+  "owner": "gideon-park",
+  "spec_ref": "CM-03",
+  "task_id": "retry-bridge-0777",
+  "title": "Network Retry Bridge 0777"
+}

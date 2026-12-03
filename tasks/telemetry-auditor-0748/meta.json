@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 2,
+  "owner": "gideon-park",
+  "spec_ref": "CM-04",
+  "task_id": "telemetry-auditor-0748",
+  "title": "Logging And Telemetry Auditor 0748"
+}

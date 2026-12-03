@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 6,
+  "owner": "gideon-park",
+  "spec_ref": "CM-05",
+  "task_id": "auth-runner-0800",
+  "title": "Access Control Runner 0800"
+}

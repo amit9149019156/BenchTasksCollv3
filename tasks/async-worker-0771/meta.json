@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 1,
+  "owner": "gideon-park",
+  "spec_ref": "CM-01",
+  "task_id": "async-worker-0771",
+  "title": "Async Scheduling Worker 0771"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 7,
+  "owner": "gideon-park",
+  "spec_ref": "CM-06",
+  "task_id": "schema-gateway-0752",
+  "title": "Data Validation Gateway 0752"
+}

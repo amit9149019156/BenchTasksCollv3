@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 2,
+  "owner": "gideon-park",
+  "spec_ref": "CM-01",
+  "task_id": "async-gateway-0742",
+  "title": "Async Scheduling Gateway 0742"
+}

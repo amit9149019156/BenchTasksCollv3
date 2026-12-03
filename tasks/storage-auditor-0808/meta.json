@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 4,
+  "owner": "gideon-park",
+  "spec_ref": "CM-07",
+  "task_id": "storage-auditor-0808",
+  "title": "Storage Sync Auditor 0808"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Search Index",
+  "complexity": 6,
+  "owner": "gideon-park",
+  "spec_ref": "CM-09",
+  "task_id": "index-normalizer-0804",
+  "title": "Search Index Normalizer 0804"
+}

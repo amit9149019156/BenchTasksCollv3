@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 3,
+  "owner": "gideon-park",
+  "spec_ref": "CM-11",
+  "task_id": "parser-gateway-0722",
+  "title": "File Parsing Gateway 0722"
+}

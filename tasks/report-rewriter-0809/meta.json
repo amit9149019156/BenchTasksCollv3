@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 7,
+  "owner": "gideon-park",
+  "spec_ref": "CM-08",
+  "task_id": "report-rewriter-0809",
+  "title": "Report Rendering Rewriter 0809"
+}
