@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 1,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-06",
+  "task_id": "retry-normalizer-0224",
+  "title": "Network Retry Normalizer 0224"
+}

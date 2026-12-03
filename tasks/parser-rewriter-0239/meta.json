@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 7,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-02",
+  "task_id": "parser-rewriter-0239",
+  "title": "File Parsing Rewriter 0239"
+}

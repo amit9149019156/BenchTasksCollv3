@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 9,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-07",
+  "task_id": "storage-gateway-0202",
+  "title": "Storage Sync Gateway 0202"
+}

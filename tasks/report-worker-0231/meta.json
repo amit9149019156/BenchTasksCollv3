@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 10,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-08",
+  "task_id": "report-worker-0231",
+  "title": "Report Rendering Worker 0231"
+}

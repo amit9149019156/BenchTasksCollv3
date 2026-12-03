@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 9,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-dispatcher-0166",
+  "title": "Logging And Telemetry Dispatcher 0166"
+}

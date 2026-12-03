@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 6,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-01",
+  "task_id": "async-checker-0123",
+  "title": "Async Scheduling Checker 0123"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 6,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-02",
+  "task_id": "schema-checker-0203",
+  "title": "Data Validation Checker 0203"
+}

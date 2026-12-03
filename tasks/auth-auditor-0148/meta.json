@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 10,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-05",
+  "task_id": "auth-auditor-0148",
+  "title": "Access Control Auditor 0148"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 8,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-07",
+  "task_id": "storage-collector-0195",
+  "title": "Storage Sync Collector 0195"
+}

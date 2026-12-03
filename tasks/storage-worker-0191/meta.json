@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 10,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-07",
+  "task_id": "storage-worker-0191",
+  "title": "Storage Sync Worker 0191"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 3,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-worker-0121",
+  "title": "Logging And Telemetry Worker 0121"
+}

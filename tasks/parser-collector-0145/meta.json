@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 4,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-10",
+  "task_id": "parser-collector-0145",
+  "title": "File Parsing Collector 0145"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 2,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-auditor-0218",
+  "title": "Logging And Telemetry Auditor 0218"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 5,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-08",
+  "task_id": "report-collector-0225",
+  "title": "Report Rendering Collector 0225"
+}

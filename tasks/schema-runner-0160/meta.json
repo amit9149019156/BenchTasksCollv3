@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 2,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-02",
+  "task_id": "schema-runner-0160",
+  "title": "Data Validation Runner 0160"
+}

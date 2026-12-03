@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 3,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-04",
+  "task_id": "parser-checker-0153",
+  "title": "File Parsing Checker 0153"
+}

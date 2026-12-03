@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 4,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-08",
+  "task_id": "report-dispatcher-0216",
+  "title": "Report Rendering Dispatcher 0216"
+}

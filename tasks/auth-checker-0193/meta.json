@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 7,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-05",
+  "task_id": "auth-checker-0193",
+  "title": "Access Control Checker 0193"
+}

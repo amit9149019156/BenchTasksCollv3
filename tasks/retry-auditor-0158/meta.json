@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 2,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-06",
+  "task_id": "retry-auditor-0158",
+  "title": "Network Retry Auditor 0158"
+}

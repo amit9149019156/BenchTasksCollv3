@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 7,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-01",
+  "task_id": "async-normalizer-0134",
+  "title": "Async Scheduling Normalizer 0134"
+}

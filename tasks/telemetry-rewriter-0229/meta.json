@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 2,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-05",
+  "task_id": "telemetry-rewriter-0229",
+  "title": "Logging And Telemetry Rewriter 0229"
+}

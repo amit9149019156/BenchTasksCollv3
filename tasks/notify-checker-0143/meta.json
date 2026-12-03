@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 4,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-10",
+  "task_id": "notify-checker-0143",
+  "title": "Notification Dispatch Checker 0143"
+}

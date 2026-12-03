@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 8,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-06",
+  "task_id": "telemetry-gateway-0182",
+  "title": "Logging And Telemetry Gateway 0182"
+}

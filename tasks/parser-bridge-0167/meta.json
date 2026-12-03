@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 9,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-04",
+  "task_id": "parser-bridge-0167",
+  "title": "File Parsing Bridge 0167"
+}

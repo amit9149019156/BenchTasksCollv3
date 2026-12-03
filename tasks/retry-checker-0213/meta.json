@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 8,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-06",
+  "task_id": "retry-checker-0213",
+  "title": "Network Retry Checker 0213"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 8,
+  "owner": "bruno-alves",
+  "spec_ref": "CM-03",
+  "task_id": "notify-auditor-0238",
+  "title": "Notification Dispatch Auditor 0238"
+}
