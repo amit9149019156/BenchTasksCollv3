@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 7,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-01",
+  "task_id": "async-collector-0575",
+  "title": "Async Scheduling Collector 0575"
+}

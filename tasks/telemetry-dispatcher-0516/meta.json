@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 5,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-dispatcher-0516",
+  "title": "Logging And Telemetry Dispatcher 0516"
+}

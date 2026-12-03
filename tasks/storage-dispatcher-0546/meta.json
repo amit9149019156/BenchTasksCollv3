@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 8,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-07",
+  "task_id": "storage-dispatcher-0546",
+  "title": "Storage Sync Dispatcher 0546"
+}

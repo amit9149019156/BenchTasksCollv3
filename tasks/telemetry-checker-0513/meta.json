@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 4,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-02",
+  "task_id": "telemetry-checker-0513",
+  "title": "Logging And Telemetry Checker 0513"
+}

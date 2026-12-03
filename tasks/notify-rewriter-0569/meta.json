@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 7,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-04",
+  "task_id": "notify-rewriter-0569",
+  "title": "Notification Dispatch Rewriter 0569"
+}

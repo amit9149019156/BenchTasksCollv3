@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 8,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-11",
+  "task_id": "async-worker-0561",
+  "title": "Async Scheduling Worker 0561"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 7,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-10",
+  "task_id": "async-gateway-0542",
+  "title": "Async Scheduling Gateway 0542"
+}

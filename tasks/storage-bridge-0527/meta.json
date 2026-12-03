@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 8,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-07",
+  "task_id": "storage-bridge-0527",
+  "title": "Storage Sync Bridge 0527"
+}

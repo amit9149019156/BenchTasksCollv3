@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 8,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-rewriter-0539",
+  "title": "Logging And Telemetry Rewriter 0539"
+}

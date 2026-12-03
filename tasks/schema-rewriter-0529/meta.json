@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 3,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-02",
+  "task_id": "schema-rewriter-0529",
+  "title": "Data Validation Rewriter 0529"
+}

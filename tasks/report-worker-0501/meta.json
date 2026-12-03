@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 8,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-08",
+  "task_id": "report-worker-0501",
+  "title": "Report Rendering Worker 0501"
+}

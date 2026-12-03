@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 9,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-06",
+  "task_id": "retry-auditor-0568",
+  "title": "Network Retry Auditor 0568"
+}

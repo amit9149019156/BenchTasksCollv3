@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 6,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-04",
+  "task_id": "parser-bridge-0507",
+  "title": "File Parsing Bridge 0507"
+}

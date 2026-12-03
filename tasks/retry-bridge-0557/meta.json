@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 7,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-08",
+  "task_id": "retry-bridge-0557",
+  "title": "Network Retry Bridge 0557"
+}

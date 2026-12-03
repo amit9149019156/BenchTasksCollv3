@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 1,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-03",
+  "task_id": "async-dispatcher-0566",
+  "title": "Async Scheduling Dispatcher 0566"
+}

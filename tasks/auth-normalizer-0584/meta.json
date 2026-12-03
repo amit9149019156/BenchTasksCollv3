@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 10,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-05",
+  "task_id": "auth-normalizer-0584",
+  "title": "Access Control Normalizer 0584"
+}

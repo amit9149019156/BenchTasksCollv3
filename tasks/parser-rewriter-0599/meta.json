@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 2,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-04",
+  "task_id": "parser-rewriter-0599",
+  "title": "File Parsing Rewriter 0599"
+}

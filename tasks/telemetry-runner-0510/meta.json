@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 4,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-runner-0510",
+  "title": "Logging And Telemetry Runner 0510"
+}

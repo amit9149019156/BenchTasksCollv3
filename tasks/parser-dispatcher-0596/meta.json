@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 5,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-04",
+  "task_id": "parser-dispatcher-0596",
+  "title": "File Parsing Dispatcher 0596"
+}

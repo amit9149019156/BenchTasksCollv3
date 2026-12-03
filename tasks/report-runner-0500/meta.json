@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 6,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-08",
+  "task_id": "report-runner-0500",
+  "title": "Report Rendering Runner 0500"
+}

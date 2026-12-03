@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 7,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-10",
+  "task_id": "notify-checker-0593",
+  "title": "Notification Dispatch Checker 0593"
+}

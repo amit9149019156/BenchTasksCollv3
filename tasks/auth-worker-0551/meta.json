@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 1,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-01",
+  "task_id": "auth-worker-0551",
+  "title": "Access Control Worker 0551"
+}

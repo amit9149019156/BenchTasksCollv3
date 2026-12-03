@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 2,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-05",
+  "task_id": "auth-gateway-0582",
+  "title": "Access Control Gateway 0582"
+}

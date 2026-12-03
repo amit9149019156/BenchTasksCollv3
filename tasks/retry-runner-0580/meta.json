@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 1,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-06",
+  "task_id": "retry-runner-0580",
+  "title": "Network Retry Runner 0580"
+}

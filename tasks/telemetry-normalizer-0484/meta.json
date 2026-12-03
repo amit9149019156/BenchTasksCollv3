@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 10,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-normalizer-0484",
+  "title": "Logging And Telemetry Normalizer 0484"
+}

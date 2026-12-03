@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 4,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-05",
+  "task_id": "auth-collector-0595",
+  "title": "Access Control Collector 0595"
+}

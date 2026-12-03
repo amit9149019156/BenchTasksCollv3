@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 3,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-01",
+  "task_id": "async-auditor-0548",
+  "title": "Async Scheduling Auditor 0548"
+}

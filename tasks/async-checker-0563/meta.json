@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 7,
+  "owner": "emeka-okoro",
+  "spec_ref": "CM-01",
+  "task_id": "async-checker-0563",
+  "title": "Async Scheduling Checker 0563"
+}
