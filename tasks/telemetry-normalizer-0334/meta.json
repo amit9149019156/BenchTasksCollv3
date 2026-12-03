@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-normalizer-0334",
+  "title": "Logging And Telemetry Normalizer 0334"
+}

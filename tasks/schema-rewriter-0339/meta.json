@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 9,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-02",
+  "task_id": "schema-rewriter-0339",
+  "title": "Data Validation Rewriter 0339"
+}

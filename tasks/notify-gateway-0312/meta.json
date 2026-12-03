@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 4,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-10",
+  "task_id": "notify-gateway-0312",
+  "title": "Notification Dispatch Gateway 0312"
+}

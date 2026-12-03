@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-04",
+  "task_id": "schema-normalizer-0324",
+  "title": "Data Validation Normalizer 0324"
+}

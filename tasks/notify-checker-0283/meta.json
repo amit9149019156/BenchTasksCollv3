@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 6,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-10",
+  "task_id": "notify-checker-0283",
+  "title": "Notification Dispatch Checker 0283"
+}

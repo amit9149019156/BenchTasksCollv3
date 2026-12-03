@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 3,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-08",
+  "task_id": "report-collector-0325",
+  "title": "Report Rendering Collector 0325"
+}

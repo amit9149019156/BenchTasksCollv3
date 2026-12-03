@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 9,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-checker-0353",
+  "title": "Logging And Telemetry Checker 0353"
+}

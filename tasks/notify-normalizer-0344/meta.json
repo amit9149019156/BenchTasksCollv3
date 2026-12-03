@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 5,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-01",
+  "task_id": "notify-normalizer-0344",
+  "title": "Notification Dispatch Normalizer 0344"
+}

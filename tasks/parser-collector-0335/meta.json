@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 9,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-04",
+  "task_id": "parser-collector-0335",
+  "title": "File Parsing Collector 0335"
+}

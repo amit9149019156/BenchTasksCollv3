@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-05",
+  "task_id": "auth-worker-0321",
+  "title": "Access Control Worker 0321"
+}

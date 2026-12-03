@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 5,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-07",
+  "task_id": "storage-dispatcher-0296",
+  "title": "Storage Sync Dispatcher 0296"
+}

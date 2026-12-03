@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-05",
+  "task_id": "retry-normalizer-0294",
+  "title": "Network Retry Normalizer 0294"
+}

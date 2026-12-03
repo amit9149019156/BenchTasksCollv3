@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-04",
+  "task_id": "parser-checker-0323",
+  "title": "File Parsing Checker 0323"
+}

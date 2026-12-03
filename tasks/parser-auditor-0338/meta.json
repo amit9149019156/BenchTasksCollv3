@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 3,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-04",
+  "task_id": "parser-auditor-0338",
+  "title": "File Parsing Auditor 0338"
+}

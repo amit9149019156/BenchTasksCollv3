@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 9,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-08",
+  "task_id": "report-rewriter-0329",
+  "title": "Report Rendering Rewriter 0329"
+}

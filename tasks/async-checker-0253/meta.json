@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-03",
+  "task_id": "async-checker-0253",
+  "title": "Async Scheduling Checker 0253"
+}

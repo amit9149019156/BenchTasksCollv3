@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-06",
+  "task_id": "retry-checker-0273",
+  "title": "Network Retry Checker 0273"
+}

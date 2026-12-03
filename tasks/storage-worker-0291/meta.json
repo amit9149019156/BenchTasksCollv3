@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-07",
+  "task_id": "storage-worker-0291",
+  "title": "Storage Sync Worker 0291"
+}

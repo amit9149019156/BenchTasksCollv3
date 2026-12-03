@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 8,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-04",
+  "task_id": "parser-runner-0300",
+  "title": "File Parsing Runner 0300"
+}

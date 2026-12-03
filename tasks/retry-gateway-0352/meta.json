@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 6,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-06",
+  "task_id": "retry-gateway-0352",
+  "title": "Network Retry Gateway 0352"
+}

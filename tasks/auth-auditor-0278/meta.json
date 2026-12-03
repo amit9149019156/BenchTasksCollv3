@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 8,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-11",
+  "task_id": "auth-auditor-0278",
+  "title": "Access Control Auditor 0278"
+}

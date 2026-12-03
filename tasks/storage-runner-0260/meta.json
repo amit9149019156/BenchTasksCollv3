@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 8,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-07",
+  "task_id": "storage-runner-0260",
+  "title": "Storage Sync Runner 0260"
+}

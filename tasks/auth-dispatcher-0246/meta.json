@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 4,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-05",
+  "task_id": "auth-dispatcher-0246",
+  "title": "Access Control Dispatcher 0246"
+}

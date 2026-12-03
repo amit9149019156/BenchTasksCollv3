@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 10,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-10",
+  "task_id": "notify-collector-0295",
+  "title": "Notification Dispatch Collector 0295"
+}

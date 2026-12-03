@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 5,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-05",
+  "task_id": "auth-runner-0290",
+  "title": "Access Control Runner 0290"
+}

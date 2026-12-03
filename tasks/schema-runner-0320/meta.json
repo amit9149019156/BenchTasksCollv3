@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 5,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-12",
+  "task_id": "schema-runner-0320",
+  "title": "Data Validation Runner 0320"
+}

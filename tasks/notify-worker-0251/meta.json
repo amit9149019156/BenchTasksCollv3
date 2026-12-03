@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 8,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-10",
+  "task_id": "notify-worker-0251",
+  "title": "Notification Dispatch Worker 0251"
+}

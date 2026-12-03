@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 8,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-04",
+  "task_id": "parser-gateway-0282",
+  "title": "File Parsing Gateway 0282"
+}

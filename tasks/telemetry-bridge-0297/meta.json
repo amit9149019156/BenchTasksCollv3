@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-bridge-0297",
+  "title": "Logging And Telemetry Bridge 0297"
+}

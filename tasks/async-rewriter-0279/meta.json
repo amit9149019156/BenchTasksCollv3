@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 4,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-01",
+  "task_id": "async-rewriter-0279",
+  "title": "Async Scheduling Rewriter 0279"
+}

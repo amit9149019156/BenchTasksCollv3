@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 4,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-06",
+  "task_id": "retry-auditor-0318",
+  "title": "Network Retry Auditor 0318"
+}

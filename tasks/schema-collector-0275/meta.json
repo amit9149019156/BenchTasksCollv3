@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 4,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-02",
+  "task_id": "schema-collector-0275",
+  "title": "Data Validation Collector 0275"
+}

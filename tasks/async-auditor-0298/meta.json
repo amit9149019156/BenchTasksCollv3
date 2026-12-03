@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 7,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-01",
+  "task_id": "async-auditor-0298",
+  "title": "Async Scheduling Auditor 0298"
+}

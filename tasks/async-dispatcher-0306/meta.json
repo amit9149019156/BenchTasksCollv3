@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 4,
+  "owner": "chen-yuxuan",
+  "spec_ref": "CM-01",
+  "task_id": "async-dispatcher-0306",
+  "title": "Async Scheduling Dispatcher 0306"
+}
