@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 7,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-checker-0603",
+  "title": "Logging And Telemetry Checker 0603"
+}

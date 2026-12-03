@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 7,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-09",
+  "task_id": "async-dispatcher-0636",
+  "title": "Async Scheduling Dispatcher 0636"
+}

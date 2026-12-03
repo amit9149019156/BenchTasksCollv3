@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 7,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-01",
+  "task_id": "async-auditor-0678",
+  "title": "Async Scheduling Auditor 0678"
+}

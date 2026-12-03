@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 6,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-08",
+  "task_id": "async-checker-0663",
+  "title": "Async Scheduling Checker 0663"
+}

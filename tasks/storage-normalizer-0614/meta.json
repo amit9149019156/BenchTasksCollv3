@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 4,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-07",
+  "task_id": "storage-normalizer-0614",
+  "title": "Storage Sync Normalizer 0614"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 9,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-01",
+  "task_id": "async-rewriter-0699",
+  "title": "Async Scheduling Rewriter 0699"
+}

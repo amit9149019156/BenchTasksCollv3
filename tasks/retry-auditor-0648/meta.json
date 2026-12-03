@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 7,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-05",
+  "task_id": "retry-auditor-0648",
+  "title": "Network Retry Auditor 0648"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 7,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-06",
+  "task_id": "retry-rewriter-0609",
+  "title": "Network Retry Rewriter 0609"
+}

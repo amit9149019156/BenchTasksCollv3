@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 7,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-02",
+  "task_id": "schema-auditor-0668",
+  "title": "Data Validation Auditor 0668"
+}

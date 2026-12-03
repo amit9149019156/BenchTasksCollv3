@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 5,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-01",
+  "task_id": "async-gateway-0622",
+  "title": "Async Scheduling Gateway 0622"
+}

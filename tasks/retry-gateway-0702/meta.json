@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 8,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-08",
+  "task_id": "retry-gateway-0702",
+  "title": "Network Retry Gateway 0702"
+}

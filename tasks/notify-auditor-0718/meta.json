@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 1,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-10",
+  "task_id": "notify-auditor-0718",
+  "title": "Notification Dispatch Auditor 0718"
+}

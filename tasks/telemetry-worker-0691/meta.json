@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 10,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-worker-0691",
+  "title": "Logging And Telemetry Worker 0691"
+}

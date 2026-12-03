@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 1,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-05",
+  "task_id": "auth-gateway-0642",
+  "title": "Access Control Gateway 0642"
+}

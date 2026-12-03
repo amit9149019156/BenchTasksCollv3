@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 7,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-03",
+  "task_id": "storage-auditor-0618",
+  "title": "Storage Sync Auditor 0618"
+}

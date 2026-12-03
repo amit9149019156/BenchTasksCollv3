@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 5,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-01",
+  "task_id": "async-bridge-0697",
+  "title": "Async Scheduling Bridge 0697"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 9,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-01",
+  "task_id": "async-worker-0661",
+  "title": "Async Scheduling Worker 0661"
+}

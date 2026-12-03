@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 10,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-02",
+  "task_id": "schema-dispatcher-0706",
+  "title": "Data Validation Dispatcher 0706"
+}

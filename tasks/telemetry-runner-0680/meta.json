@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 8,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-05",
+  "task_id": "telemetry-runner-0680",
+  "title": "Logging And Telemetry Runner 0680"
+}

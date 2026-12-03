@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 3,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-03",
+  "task_id": "auth-collector-0605",
+  "title": "Access Control Collector 0605"
+}

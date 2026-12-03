@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 8,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-05",
+  "task_id": "auth-normalizer-0654",
+  "title": "Access Control Normalizer 0654"
+}

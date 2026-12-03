@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 4,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-04",
+  "task_id": "parser-checker-0683",
+  "title": "File Parsing Checker 0683"
+}

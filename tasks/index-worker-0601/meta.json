@@ -1,0 +1,8 @@
+{
+  "capability": "Search Index",
+  "complexity": 7,
+  "owner": "farah-nasser",
+  "spec_ref": "CM-05",
+  "task_id": "index-worker-0601",
+  "title": "Search Index Worker 0601"
+}
