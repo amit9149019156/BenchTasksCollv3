@@ -1,0 +1,17 @@
+{
+  "report_title": "Release Audit Report — 2026-06-15",
+  "audit_date": "2026-06-15",
+  "total_tasks": 240,
+  "certified": 54,
+  "blocked": 186,
+  "verdict": "NO-GO",
+  "reason_counts": {
+    "MISSING_ASSETS": 43,
+    "REPO_NOT_IMPLEMENTED": 58,
+    "NOTION_STATUS_MISMATCH": 18,
+    "PRIORITY_TOO_LOW": 35,
+    "REVIEW_OVERDUE": 32
+  },
+  "certified_tasks": ["bt-0009", "bt-0010", "bt-0024", "bt-0026", "bt-0027", "bt-0031", "bt-0039", "bt-0041", "bt-0046", "bt-0048", "bt-0053", "bt-0056", "bt-0058", "bt-0059", "bt-0060", "bt-0064", "bt-0069", "bt-0070", "bt-0072", "bt-0073", "bt-0074", "bt-0077", "bt-0078", "bt-0080", "bt-0089", "bt-0099", "bt-0100", "bt-0107", "bt-0110", "bt-0121", "bt-0126", "bt-0128", "bt-0129", "bt-0130", "bt-0135", "bt-0137", "bt-0138", "bt-0150", "bt-0155", "bt-0164", "bt-0168", "bt-0170", "bt-0174", "bt-0177", "bt-0179", "bt-0188", "bt-0194", "bt-0197", "bt-0201", "bt-0205", "bt-0219", "bt-0226", "bt-0231", "bt-0238"],
+  "exceptions": []
+}
