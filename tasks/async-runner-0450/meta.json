@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 9,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-01",
+  "task_id": "async-runner-0450",
+  "title": "Async Scheduling Runner 0450"
+}

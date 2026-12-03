@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 5,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-07",
+  "task_id": "storage-rewriter-0459",
+  "title": "Storage Sync Rewriter 0459"
+}

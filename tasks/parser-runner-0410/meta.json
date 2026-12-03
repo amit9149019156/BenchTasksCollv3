@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 9,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-04",
+  "task_id": "parser-runner-0410",
+  "title": "File Parsing Runner 0410"
+}

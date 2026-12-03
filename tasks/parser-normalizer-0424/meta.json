@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 5,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-12",
+  "task_id": "parser-normalizer-0424",
+  "title": "File Parsing Normalizer 0424"
+}

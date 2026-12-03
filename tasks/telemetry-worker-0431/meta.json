@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 3,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-worker-0431",
+  "title": "Logging And Telemetry Worker 0431"
+}

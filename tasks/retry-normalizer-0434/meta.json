@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 5,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-06",
+  "task_id": "retry-normalizer-0434",
+  "title": "Network Retry Normalizer 0434"
+}

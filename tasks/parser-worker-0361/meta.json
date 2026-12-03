@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 3,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-04",
+  "task_id": "parser-worker-0361",
+  "title": "File Parsing Worker 0361"
+}

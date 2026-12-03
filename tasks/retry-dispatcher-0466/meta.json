@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 6,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-06",
+  "task_id": "retry-dispatcher-0466",
+  "title": "Network Retry Dispatcher 0466"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 4,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-04",
+  "task_id": "parser-rewriter-0379",
+  "title": "File Parsing Rewriter 0379"
+}

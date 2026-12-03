@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 9,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-auditor-0408",
+  "title": "Logging And Telemetry Auditor 0408"
+}

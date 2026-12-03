@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 3,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-01",
+  "task_id": "async-gateway-0432",
+  "title": "Async Scheduling Gateway 0432"
+}

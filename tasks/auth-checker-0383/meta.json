@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 4,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-05",
+  "task_id": "auth-checker-0383",
+  "title": "Access Control Checker 0383"
+}

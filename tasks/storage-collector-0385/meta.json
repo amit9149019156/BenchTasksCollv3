@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 5,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-07",
+  "task_id": "storage-collector-0385",
+  "title": "Storage Sync Collector 0385"
+}

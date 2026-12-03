@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 7,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-07",
+  "task_id": "storage-auditor-0478",
+  "title": "Storage Sync Auditor 0478"
+}

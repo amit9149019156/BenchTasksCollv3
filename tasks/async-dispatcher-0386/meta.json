@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 8,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-01",
+  "task_id": "async-dispatcher-0386",
+  "title": "Async Scheduling Dispatcher 0386"
+}

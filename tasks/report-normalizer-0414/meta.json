@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 3,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-08",
+  "task_id": "report-normalizer-0414",
+  "title": "Report Rendering Normalizer 0414"
+}

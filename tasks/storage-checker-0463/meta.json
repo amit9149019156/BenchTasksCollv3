@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 6,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-07",
+  "task_id": "storage-checker-0463",
+  "title": "Storage Sync Checker 0463"
+}

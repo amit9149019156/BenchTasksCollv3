@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 5,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-bridge-0407",
+  "title": "Logging And Telemetry Bridge 0407"
+}

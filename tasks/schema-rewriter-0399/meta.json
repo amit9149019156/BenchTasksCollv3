@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 4,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-02",
+  "task_id": "schema-rewriter-0399",
+  "title": "Data Validation Rewriter 0399"
+}

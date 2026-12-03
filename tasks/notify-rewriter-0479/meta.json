@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 9,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-10",
+  "task_id": "notify-rewriter-0479",
+  "title": "Notification Dispatch Rewriter 0479"
+}

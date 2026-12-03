@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 8,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-05",
+  "task_id": "auth-gateway-0442",
+  "title": "Access Control Gateway 0442"
+}

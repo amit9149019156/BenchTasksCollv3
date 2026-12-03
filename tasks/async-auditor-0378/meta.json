@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 10,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-01",
+  "task_id": "async-auditor-0378",
+  "title": "Async Scheduling Auditor 0378"
+}

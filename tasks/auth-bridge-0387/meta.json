@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 5,
+  "owner": "dalia-haddad",
+  "spec_ref": "CM-05",
+  "task_id": "auth-bridge-0387",
+  "title": "Access Control Bridge 0387"
+}
