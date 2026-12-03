@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 6,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-07",
+  "task_id": "storage-worker-0061",
+  "title": "Storage Sync Worker 0061"
+}

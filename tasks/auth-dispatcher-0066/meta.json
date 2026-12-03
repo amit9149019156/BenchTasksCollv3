@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 6,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-05",
+  "task_id": "auth-dispatcher-0066",
+  "title": "Access Control Dispatcher 0066"
+}

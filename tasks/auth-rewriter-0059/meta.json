@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 6,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-05",
+  "task_id": "auth-rewriter-0059",
+  "title": "Access Control Rewriter 0059"
+}

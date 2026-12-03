@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 10,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-03",
+  "task_id": "parser-runner-0110",
+  "title": "File Parsing Runner 0110"
+}

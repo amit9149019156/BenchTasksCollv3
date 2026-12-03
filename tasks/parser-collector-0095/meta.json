@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 7,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-09",
+  "task_id": "parser-collector-0095",
+  "title": "File Parsing Collector 0095"
+}

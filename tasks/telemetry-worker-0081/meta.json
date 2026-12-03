@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 4,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-04",
+  "task_id": "telemetry-worker-0081",
+  "title": "Logging And Telemetry Worker 0081"
+}

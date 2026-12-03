@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 5,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-08",
+  "task_id": "report-checker-0053",
+  "title": "Report Rendering Checker 0053"
+}

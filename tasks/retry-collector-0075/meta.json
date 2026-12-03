@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 2,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-05",
+  "task_id": "retry-collector-0075",
+  "title": "Network Retry Collector 0075"
+}

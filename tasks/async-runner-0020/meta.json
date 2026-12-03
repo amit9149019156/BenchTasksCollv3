@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 5,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-01",
+  "task_id": "async-runner-0020",
+  "title": "Async Scheduling Runner 0020"
+}

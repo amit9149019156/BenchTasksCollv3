@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 3,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-dispatcher-0106",
+  "title": "Logging And Telemetry Dispatcher 0106"
+}

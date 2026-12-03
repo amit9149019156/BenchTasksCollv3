@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 6,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-06",
+  "task_id": "async-normalizer-0054",
+  "title": "Async Scheduling Normalizer 0054"
+}

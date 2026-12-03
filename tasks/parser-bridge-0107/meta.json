@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 7,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-04",
+  "task_id": "parser-bridge-0107",
+  "title": "File Parsing Bridge 0107"
+}

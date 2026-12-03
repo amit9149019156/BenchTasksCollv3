@@ -1,0 +1,8 @@
+{
+  "capability": "Storage Sync",
+  "complexity": 2,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-07",
+  "task_id": "storage-rewriter-0069",
+  "title": "Storage Sync Rewriter 0069"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 2,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-08",
+  "task_id": "parser-checker-0093",
+  "title": "File Parsing Checker 0093"
+}

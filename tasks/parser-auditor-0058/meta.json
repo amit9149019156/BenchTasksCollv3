@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 4,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-04",
+  "task_id": "parser-auditor-0058",
+  "title": "File Parsing Auditor 0058"
+}

@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 8,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-gateway-0082",
+  "title": "Logging And Telemetry Gateway 0082"
+}

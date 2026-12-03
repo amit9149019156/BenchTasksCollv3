@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 2,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-10",
+  "task_id": "notify-gateway-0112",
+  "title": "Notification Dispatch Gateway 0112"
+}

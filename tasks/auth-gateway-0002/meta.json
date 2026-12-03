@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 8,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-01",
+  "task_id": "auth-gateway-0002",
+  "title": "Access Control Gateway 0002"
+}

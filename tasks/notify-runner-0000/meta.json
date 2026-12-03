@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 6,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-10",
+  "task_id": "notify-runner-0000",
+  "title": "Notification Dispatch Runner 0000"
+}

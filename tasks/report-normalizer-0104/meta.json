@@ -1,0 +1,8 @@
+{
+  "capability": "Report Rendering",
+  "complexity": 10,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-08",
+  "task_id": "report-normalizer-0104",
+  "title": "Report Rendering Normalizer 0104"
+}

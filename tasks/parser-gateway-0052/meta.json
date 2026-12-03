@@ -1,0 +1,8 @@
+{
+  "capability": "File Parsing",
+  "complexity": 10,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-04",
+  "task_id": "parser-gateway-0052",
+  "title": "File Parsing Gateway 0052"
+}

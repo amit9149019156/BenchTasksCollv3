@@ -1,0 +1,8 @@
+{
+  "capability": "Data Validation",
+  "complexity": 8,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-02",
+  "task_id": "schema-gateway-0092",
+  "title": "Data Validation Gateway 0092"
+}

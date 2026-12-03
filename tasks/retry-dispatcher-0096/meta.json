@@ -1,0 +1,8 @@
+{
+  "capability": "Network Retry",
+  "complexity": 6,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-06",
+  "task_id": "retry-dispatcher-0096",
+  "title": "Network Retry Dispatcher 0096"
+}

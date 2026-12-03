@@ -1,0 +1,8 @@
+{
+  "capability": "Notification Dispatch",
+  "complexity": 9,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-10",
+  "task_id": "notify-collector-0115",
+  "title": "Notification Dispatch Collector 0115"
+}

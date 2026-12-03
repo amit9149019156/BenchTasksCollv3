@@ -1,0 +1,8 @@
+{
+  "capability": "Logging And Telemetry",
+  "complexity": 8,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-03",
+  "task_id": "telemetry-auditor-0068",
+  "title": "Logging And Telemetry Auditor 0068"
+}

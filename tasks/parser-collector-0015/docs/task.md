@@ -1,0 +1,7 @@
+# File Parsing Collector 0015
+
+Owner: amelia-zhou
+Capability: File Parsing
+Spec section: CM-04 File Parsing
+
+Build a file parsing component for parser-collector-0015. The component must be usable as a standalone module and report diagnostics through the shared telemetry shim.

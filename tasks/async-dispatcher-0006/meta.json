@@ -1,0 +1,8 @@
+{
+  "capability": "Async Scheduling",
+  "complexity": 9,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-01",
+  "task_id": "async-dispatcher-0006",
+  "title": "Async Scheduling Dispatcher 0006"
+}

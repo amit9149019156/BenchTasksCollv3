@@ -1,0 +1,8 @@
+{
+  "capability": "Access Control",
+  "complexity": 4,
+  "owner": "amelia-zhou",
+  "spec_ref": "CM-05",
+  "task_id": "auth-checker-0083",
+  "title": "Access Control Checker 0083"
+}
